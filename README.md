@@ -32,4 +32,14 @@ Building scalable products, enterprise systems, and secure digital platforms.
 I am a **Product Engineer** and **Entrepreneur**, also a **Security Researcher** passionate about information security.  
 I build **scalable, secure, and business-driven systems** combining software architecture, cybersecurity awareness, and product strategy.
 
+---
 
+### <p>🌐 Connect </p>
+<p align="center">
+  <a href="mailto:DragonIvar@proton.me" target="_blank">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/MRZER00" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
