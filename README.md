@@ -32,7 +32,4 @@ Building scalable products, enterprise systems, and secure digital platforms.
 I am a **Product Engineer** and **Entrepreneur**, also a **Security Researcher** passionate about information security.  
 I build **scalable, secure, and business-driven systems** combining software architecture, cybersecurity awareness, and product strategy.
 
----
 
-## 🌐 Connect
-- GitHub: [MRZER00](https://github.com/MRZER00)
